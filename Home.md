@@ -13,6 +13,7 @@ Testing DSL:
 
 - Allow for mixin methods
 - Try to allow for a binding of Capybara `page` so that it does not have to be passed in every time
+- Allow for name to be optional -- could be composed of something... clever?
 
 Workflow:
 
