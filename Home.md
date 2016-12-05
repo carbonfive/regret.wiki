@@ -22,3 +22,7 @@ Workflow:
 - Screenshot diffs can all be seen on a web page for easy viewing
 - Cleanup of old screenshots based on manifest
 
+Driver integration:
+
+- Try to find appropriate methods for most popular drivers
+- Allow lambda for arbitrary resize/selector methods for lesser-known drivers
