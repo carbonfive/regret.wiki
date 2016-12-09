@@ -4,9 +4,9 @@ Ideas and To-dos:
 
 Viewports:
 
-- Support multiple viewports
+- ~~Support multiple viewports~~
 - Support arbitrary code execution between viewport changes
-- Allow viewport sizes to be defined via config
+- ~~Allow viewport sizes to be defined via config~~
 - Allow a default set of viewports be tested against
 
 Testing DSL:
